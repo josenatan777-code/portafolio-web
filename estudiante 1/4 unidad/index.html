@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Completa de Git y GitHub</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>📘 Guía de Git y GitHub</h1>
+        <p>Aprende a usar control de versiones en tus proyectos web</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#que-es">¿Qué son?</a></li>
+            <li><a href="#instalacion">Instalación</a></li>
+            <li><a href="#comandos">Comandos</a></li>
+            <li><a href="#github">GitHub</a></li>
+            <li><a href="#flujo">Flujo de trabajo</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="que-es">
+            <h2>1. ¿Qué son Git y GitHub?</h2>
+            <div class="comparacion">
+                <div class="tarjeta">
+                    <h3>🖥️ Git</h3>
+                    <p>Es un <strong>sistema de control de versiones</strong> que registra cambios en tus archivos.</p>
+                    <p>Funciona en tu computadora (local).</p>
+                </div>
+                <div class="tarjeta">
+                    <h3>☁️ GitHub</h3>
+                    <p>Es una <strong>plataforma en la nube</strong> que aloja tus repositorios de Git.</p>
+                    <p>Funciona en internet (remoto).</p>
+                </div>
+            </div>
+            <div class="analogia">
+                <p>💡 <strong>Analogía:</strong> Git es una cámara de fotos que toma instantáneas de tu trabajo; GitHub es un álbum donde compartes esas fotos.</p>
+            </div>
+        </section>
+
+        <section id="instalacion">
+            <h2>2. Instalación y configuración</h2>
+            <h3>📥 Instalar Git</h3>
+            <p>Descarga desde: <strong>git-scm.com</strong></p>
+            
+            <h3>⚙️ Configurar tu identidad</h3>
+            <div class="codigo">
+git config --global user.name "Tu Nombre"
+git config --global user.email "tu.correo@ejemplo.com"
+
+# Verificar
+git config --list
+            </div>
+        </section>
+
+        <section id="comandos">
+            <h2>3. Comandos básicos de Git</h2>
+            
+            <h3>🆕 Iniciar un repositorio</h3>
+            <div class="codigo">git init</div>
+
+            <h3>📁 Ver estado</h3>
+            <div class="codigo">git status</div>
+
+            <h3>➕ Preparar archivos</h3>
+            <div class="codigo">
+# Un archivo
+git add index.html
+
+# Todos los archivos
+git add .
+            </div>
+
+            <h3>✅ Guardar cambios</h3>
+            <div class="codigo">git commit -m "Mensaje claro del cambio"</div>
+
+            <h3>📜 Historial</h3>
+            <div class="codigo">git log</div>
+        </section>
+
+        <section id="github">
+            <h2>4. Subir tu código a GitHub</h2>
+            
+            <h3>Paso 1 — Crear repositorio en GitHub</h3>
+            <p>1. Inicia sesión en github.com<br>
+            2. Botón <strong>New</strong> → ponle nombre → elige Public → crea el repositorio</p>
+
+            <h3>Paso 2 — Conectar con GitHub</h3>
+            <div class="codigo">git remote add origin https://github.com/tu-usuario/mi-proyecto.git</div>
+
+            <h3>Paso 3 — Subir</h3>
+            <div class="codigo">
+git branch -M main
+git push -u origin main
+            </div>
+
+            <h3>📥 Descargar y clonar</h3>
+            <div class="codigo">
+# Traer cambios desde GitHub
+git pull origin main
+
+# Clonar un repositorio existente
+git clone https://github.com/tu-usuario/mi-proyecto.git
+            </div>
+        </section>
+
+        <section id="flujo">
+            <h2>5. Flujo de trabajo recomendado</h2>
+            <div class="pasos">
+                <p><span>1</span> git status → revisa qué cambió</p>
+                <p><span>2</span> git add . → selecciona los archivos</p>
+                <p><span>3</span> git commit -m "Descripción del cambio" → guarda la versión</p>
+                <p><span>4</span> git push origin main → súbelo a GitHub</p>
+            </div>
+
+            <h3>🚫 Archivo .gitignore</h3>
+            <p>Archivo que le dice a Git qué NO subir:</p>
+            <div class="codigo">
+# Archivos temporales
+*.log
+.DS_Store
+node_modules/
+            </div>
+        </section>
+
+        <section>
+            <h2>6. Resumen del ciclo completo</h2>
+            <div class="codigo ciclo">
+git init → git add . → git commit -m "mensaje" → git remote add origin → git push -u origin main
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Guía creada para aprender Git y GitHub — ¡Feliz código! 🚀</p>
+        <button id="boton">¡Hecho con éxito!</button>
+        <p id="mensaje"></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

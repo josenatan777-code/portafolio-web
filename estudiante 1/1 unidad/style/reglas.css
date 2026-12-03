@@ -1,0 +1,24 @@
+/*aqui se coloca reglas CSS utilizando primeramente los selectores*/
+#titulo{
+    color: red;
+    font-size: 12px;
+    text-align: center;
+}
+
+.p1{
+    color: blue;
+    font-size: 15px;
+}
+
+#cristiano{
+    background-color: rgb(165, 233, 238);
+    color: rgb(128, 128, 0);
+    font-size: 18px;
+}
+#biografia{
+    color:blueviolet;
+}
+.p2{
+
+    background-color: rgb(218, 231, 177);
+}
